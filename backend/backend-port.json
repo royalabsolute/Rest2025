@@ -1,0 +1,12 @@
+{
+  "backend_port": 5000,
+  "server_ip": "192.168.1.2",
+  "local_url": "http://localhost:5000",
+  "lan_url": "http://192.168.1.2:5000",
+  "zerotier_url": "http://10.241.2.220:5000",
+  "api_local": "http://localhost:5000/api",
+  "api_lan": "http://192.168.1.2:5000/api",
+  "api_zerotier": "http://10.241.2.220:5000/api",
+  "status": "running",
+  "timestamp": "2026-05-27T17:38:17.368Z"
+}
